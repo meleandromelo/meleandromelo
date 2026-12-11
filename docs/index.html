@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Leandro Melo · QA e automação web com Python, Selenium, Playwright e Robot Framework. Fluxos críticos, regressão, diagnóstico de falhas e integração contínua.">
+  <meta name="description" content="Leandro Melo · QA Test Engineer. Testes manuais e automatizados web, mobile e API, autorização, assistentes multimodais e integração em CI/CD.">
   <title>Leandro Melo · Portfólio de QA</title>
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" hreflang="pt-BR" href="https://meleandromelo.github.io/meleandromelo/">
@@ -14,15 +14,15 @@
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="mast wrap">
     <a class="brand" href="#conteudo">Leandro Melo</a>
-    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#abordagem">Como trabalho</a><a href="#contacto">Contacto ↓</a></nav>
+    <nav aria-label="Navegação principal"><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#abordagem">Como trabalho</a><a href="#contacto">Contacto ↓</a></nav>
     <nav class="language-switch" aria-label="Idioma"><a href="index.html?lang=pt" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a><a href="en.html?lang=en" lang="en" hreflang="en">English</a></nav>
   </header>
   <main id="conteudo" class="wrap">
     <section class="intro" aria-labelledby="title">
       <div>
-        <p class="label">QA · Python · Automação web</p>
+        <p class="label">QA Test Engineer · Web · Mobile · API</p>
         <h1 id="title">Automação de testes<span>.</span></h1>
-        <p class="lead">Sou Leandro Melo. Automatizo fluxos críticos para detectar regressões em acesso, compras e dados. Código organizado, evidências de falha e integração em CI para apoiar o diagnóstico.</p>
+        <p class="lead">Sou Leandro Melo, QA Test Engineer com experiência em testes manuais e automatizados para web, mobile e APIs. Valido regras de negócio e fluxos críticos com foco em regressão, evidências de falha e integração em CI/CD.</p>
         <p class="intro-links"><a class="button" href="#projetos">Explorar os projetos ↓</a><a href="#contacto">Entrar em contacto ↓</a></p>
         <ul class="overview" aria-label="Portfólio em números"><li><strong>4</strong> projetos web</li><li><strong>34</strong> cenários</li><li><strong>2</strong> suítes com CI</li></ul>
       </div>
@@ -36,10 +36,38 @@ subtotal, tax, total = checkout.totals()
         <a href="https://github.com/meleandromelo/Automation-Selenium-E2E/blob/main/tests/test_checkout.py">Ler o teste completo ↗</a>
       </figure>
     </section>
+    <section id="experiencia" class="approach" aria-labelledby="experience-title">
+      <p class="label">Experiência profissional</p>
+      <h2 id="experience-title">Qualidade além da interface.</h2>
+      <p class="section-intro">Testes funcionais, de regressão e smoke em web e mobile, com atenção às regras de negócio e ao comportamento de integrações.</p>
+      <div class="approach-grid">
+        <div>
+          <h3>APIs e segurança</h3>
+          <ul>
+            <li>Automação de operações CRUD, validação de respostas e integridade de payloads JSON, com Postman e APIs REST.</li>
+            <li>Checagens de autorização por perfil (RBAC) e acesso a recursos para identificar falhas como IDOR/BOLA.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>IA multimodal</h3>
+          <ul>
+            <li>Validação de assistentes com fala, visão, memória de contexto e integrações Search/Maps em web e mobile.</li>
+            <li>Verificação de latência de resposta e regressão em cenários reais, acompanhando o comportamento de fluxos complexos.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>CI/CD e manutenção</h3>
+          <ul>
+            <li>Código de testes em Git/GitHub, com feature branches e pull requests. Suítes de API e regressão integradas a pipelines como critérios de qualidade.</li>
+            <li>Keywords, locators e resources reutilizáveis para ampliar a cobertura e facilitar a manutenção.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
     <section id="projetos" aria-labelledby="cases">
       <p class="label">Projetos selecionados</p>
       <h2 id="cases">Do risco à verificação.</h2>
-      <p class="section-intro">Quatro projetos em ambientes de demonstração. Comece pelo risco coberto, consulte os cenários e explore as evidências.</p>
+      <p class="section-intro">Quatro projetos públicos em ambientes de demonstração. Comece pelo risco coberto, consulte os cenários e explore as evidências.</p>
       <div class="grid">
         <article>
           <p class="project-kicker">01 / Compra e integridade de valores <span>7 cenários</span></p>
@@ -104,7 +132,7 @@ subtotal, tax, total = checkout.totals()
           <h3>Esperar e diagnosticar</h3>
           <ul>
             <li>Aguardo o estado necessário: elemento visível ou campo habilitado. Uso esperas explícitas no Selenium e auto-waiting com <code>expect</code> no Playwright para reduzir falhas de sincronização.</li>
-            <li>Na CI, parto do relatório, confiro a screenshot e, no Playwright, reviso o trace para localizar a ação e o estado que falharam.</li>
+            <li>Nos projetos Python deste portfólio, a CI executa os testes a cada push e pull request e salva relatórios HTML/JUnit. Em falhas, consulto screenshots e, no Playwright, o trace de ações e estados.</li>
           </ul>
         </div>
         <div>
@@ -118,9 +146,9 @@ subtotal, tax, total = checkout.totals()
     </section>
     <section id="contacto" class="contact" aria-labelledby="contact-title">
       <div>
-        <p class="label">Portugal / remoto · Foco de oportunidades</p>
+        <p class="label">Lisboa, Portugal / remoto · Foco de oportunidades</p>
         <h2 id="contact-title">Vamos conversar sobre qualidade?</h2>
-        <p>Procura alguém para apoiar a qualidade de aplicações web? Conheça o meu código ou entre em contacto para conversar sobre QA e automação de testes.</p>
+        <p>Procura alguém para apoiar a qualidade em web, mobile e APIs? Conheça o meu código ou entre em contacto para conversar sobre testes manuais e automação.</p>
       </div>
       <div class="contact-links">
         <a class="button" href="mailto:meleandromelo@gmail.com">Enviar e-mail ↗</a>
