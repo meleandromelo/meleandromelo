@@ -11,7 +11,7 @@
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="mast wrap">
     <a class="brand" href="#conteudo">Leandro Melo</a>
-    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#robot">Robot Framework</a><a href="https://github.com/meleandromelo">GitHub ↗</a></nav>
+    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#robot">Robot Framework</a><a href="#abordagem">Como trabalho</a><a href="https://github.com/meleandromelo">GitHub ↗</a></nav>
   </header>
   <main id="conteudo" class="wrap">
     <section class="intro" aria-labelledby="title">
@@ -77,6 +77,32 @@ subtotal, tax, total = checkout.totals()
           <p class="ci-status">Execução local documentada · CI ainda não configurada.</p>
           <div class="links"><a href="https://github.com/meleandromelo/desafio-login-robot">Repositório ↗</a><a href="https://github.com/meleandromelo/desafio-login-robot#instalação-e-execução">Relatórios e execução ↗</a><a href="https://github.com/meleandromelo/desafio-login-robot/blob/main/tests/login_tests.robot">Ler os cenários ↗</a></div>
         </article>
+      </div>
+    </section>
+    <section id="abordagem" class="approach" aria-labelledby="approach-title">
+      <h2 id="approach-title">Como estruturo automação e investigo falhas</h2>
+      <div class="approach-grid">
+        <div>
+          <h3>Organizar para manter</h3>
+          <ul>
+            <li>Testes descrevem o fluxo e o resultado esperado; Page Objects e keywords concentram ações e locators reutilizáveis.</li>
+            <li>Exemplo: uma mudança no campo de login é ajustada no seletor compartilhado, sem editar cada cenário.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Esperar e diagnosticar</h3>
+          <ul>
+            <li>Aguardo o estado necessário: elemento visível ou campo habilitado. Uso esperas explícitas no Selenium e auto-waiting com <code>expect</code> no Playwright para reduzir falhas de sincronização.</li>
+            <li>Na CI, parto do relatório, confiro a screenshot e, no Playwright, reviso o trace para localizar a ação e o estado que falharam.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Escolher a cobertura</h3>
+          <ul>
+            <li>Priorizo fluxos críticos e regressões repetíveis: acesso, persistência do carrinho e confirmação da compra.</li>
+            <li>Reservo exploração e percepção visual para avaliação manual. Para regras isoladas, como cálculo de imposto, prefiro testes unitários ou de API quando essa camada está disponível.</li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
