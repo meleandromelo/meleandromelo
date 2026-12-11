@@ -16,4 +16,4 @@ Uso Pytest para organizar as asserções e Page Objects para concentrar as inter
 ## Robot Framework
 
 - **[Desafio de login](https://github.com/meleandromelo/desafio-login-robot)** — três casos distinguem acesso válido, usuário inválido e senha inválida usando SeleniumLibrary.
-- **[Automation Exercise](https://github.com/meleandromelo/automation_exercise)** — cenário de cadastro e exclusão de conta com palavras-chave que descrevem as ações do usuário.
+- **[Automation Exercise](https://github.com/meleandromelo/automation_exercise)** — suíte com 16 cenários de ponta a ponta, cobrindo cadastro, autenticação, navegação e operações da conta com palavras-chave que descrevem as ações do usuário.

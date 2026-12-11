@@ -44,6 +44,9 @@ article { display: flex; flex-direction: column; border-top: 2px solid var(--ink
 h3 { font-size: 2.05rem; line-height: 1.15; }
 article p { margin: .9rem 0 0; max-width: 55ch; }
 .evidence { color: var(--muted); font-size: .94rem; padding-bottom: 1.5rem; }
+.project-shot { margin: .5rem 0 1.25rem; border: 1px solid var(--line); background: #fff; }
+.project-shot img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+.project-shot figcaption { display: block; padding: .65rem .8rem; color: var(--muted); font: .82rem/1.5 "Segoe UI", Arial, sans-serif; }
 .links { gap: 1.5rem; margin-top: auto; font-weight: 600; }
 .more { margin: 3rem 0 5rem; }
 .row { border-top: 1px solid var(--line); padding-block: 1rem; gap: 1.2rem; text-decoration: none; }
