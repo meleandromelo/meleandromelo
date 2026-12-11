@@ -11,69 +11,76 @@
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="mast wrap">
     <a class="brand" href="#conteudo">Leandro Melo</a>
-    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#robot">Robot Framework</a><a href="#abordagem">Como trabalho</a><a href="https://github.com/meleandromelo">GitHub ↗</a></nav>
+    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#abordagem">Como trabalho</a><a href="#contacto">Contacto ↓</a></nav>
   </header>
   <main id="conteudo" class="wrap">
     <section class="intro" aria-labelledby="title">
       <div>
-        <p class="label">Portfólio de QA</p>
+        <p class="label">QA · Python · Automação web</p>
         <h1 id="title">Automação de testes<span>.</span></h1>
-        <p class="lead">Sou Leandro Melo. Automatizo fluxos críticos de aplicações web para detectar regressões em autenticação, compras e dados exibidos ao usuário.</p>
-        <p class="lead">Organizo testes reutilizáveis, registro evidências de falha para apoiar o diagnóstico e integro as suítes Python à CI com GitHub Actions.</p>
-        <p class="intro-links"><a href="#projetos">Explorar os projetos ↓</a><a href="https://github.com/meleandromelo">Meu perfil no GitHub ↗</a></p>
+        <p class="lead">Sou Leandro Melo. Automatizo fluxos críticos para detectar regressões em acesso, compras e dados. Código organizado, evidências de falha e integração em CI para apoiar o diagnóstico.</p>
+        <p class="intro-links"><a class="button" href="#projetos">Explorar os projetos ↓</a><a href="#contacto">Entrar em contacto ↓</a></p>
+        <ul class="overview" aria-label="Portfólio em números"><li><strong>4</strong> projetos web</li><li><strong>34</strong> cenários</li><li><strong>2</strong> suítes com CI</li></ul>
       </div>
       <figure class="specimen">
-        <figcaption>Um teste do portfólio <span>Python</span></figcaption>
+        <figcaption><span class="specimen-label">Dentro do teste</span><strong>O total do pedido está correto?</strong></figcaption>
         <pre><code><span class="comment"># Conferência do pedido</span>
 subtotal, tax, total = checkout.totals()
 
 <b>assert</b> total == subtotal + tax</code></pre>
-        <a href="https://github.com/meleandromelo/Automation-Selenium-E2E/blob/main/tests/test_checkout.py">Ler o teste de checkout ↗</a>
+        <p class="code-context">Trecho do checkout · Selenium + Pytest. A asserção confere a soma; o teste completo também recalcula os valores a partir da vitrine.</p>
+        <a href="https://github.com/meleandromelo/Automation-Selenium-E2E/blob/main/tests/test_checkout.py">Ler o teste completo ↗</a>
       </figure>
     </section>
     <section id="projetos" aria-labelledby="cases">
-      <h2 id="cases">Qualidade aplicada a fluxos críticos</h2>
-      <p class="section-intro">Projetos em sites de demonstração: cada suíte parte de um risco para o usuário e verifica o comportamento esperado na interface.</p>
+      <p class="label">Projetos selecionados</p>
+      <h2 id="cases">Do risco à verificação.</h2>
+      <p class="section-intro">Quatro projetos em ambientes de demonstração. Comece pelo risco coberto, consulte os cenários e explore as evidências.</p>
       <div class="grid">
         <article>
-          <p class="label">Selenium · Pytest · 7 cenários</p>
+          <p class="project-kicker">01 / Compra e integridade de valores <span>7 cenários</span></p>
           <h3>SauceDemo</h3>
-          <p class="risk"><strong>Risco coberto:</strong> itens perdidos no carrinho ou valores incorretos no fechamento da compra.</p>
-          <p>Sete cenários verificam login, ordenação, persistência do carrinho e checkout. O resumo é comparado aos itens e preços da vitrine; subtotal, imposto de 8% e total são recalculados antes da confirmação.</p>
-          <figure class="project-shot"><img src="images/saucedemo-inventory.png" alt="Página de inventário do SauceDemo com produtos e preços" loading="lazy"><figcaption>Inventário do SauceDemo · evidência visual do fluxo</figcaption></figure>
-          <p class="evidence">Relatórios HTML e JUnit; capturas de falha incorporadas ao HTML. O workflow está configurado para salvar os resultados como artefato.</p>
-          <div class="links"><a href="https://github.com/meleandromelo/Automation-Selenium-E2E">Repositório ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E/actions/workflows/selenium-tests.yml">Execuções na CI ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E#relatórios-e-integração-contínua">Relatórios e evidências ↗</a><a href="images/saucedemo-inventory.png">Abrir captura</a></div>
+          <ul class="badges" aria-label="Stack e tipo de teste do SauceDemo"><li>Selenium</li><li>Pytest</li><li>E2E</li><li class="badge-ci">CI</li></ul>
+          <p class="risk"><strong>Risco coberto:</strong> perder itens ou cobrar valores incorretos no checkout.</p>
+          <p>Login, ordenação, carrinho e compra. O teste confere itens e preços da vitrine e recalcula subtotal, imposto e total.</p>
+          <figure class="project-shot"><a href="images/saucedemo-inventory.png" aria-label="Ampliar captura do inventário do SauceDemo"><img src="images/saucedemo-inventory.png" alt="Inventário do SauceDemo mostrando nomes de produtos, preços e botões de compra" width="1200" height="760" loading="lazy"></a><figcaption><strong>De onde vêm os preços?</strong> Esta é a vitrine usada como referência para conferir o resumo do pedido. <a href="images/saucedemo-inventory.png">Ver captura completa ↗</a></figcaption></figure>
+          <p class="evidence"><strong>Diagnóstico:</strong> HTML + JUnit e screenshot de falha. Upload de resultados configurado na CI.</p>
+          <div class="links"><a href="https://github.com/meleandromelo/Automation-Selenium-E2E">Repositório ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E/actions/workflows/selenium-tests.yml">Execuções na CI ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E#relatórios-e-integração-contínua">Relatórios e evidências ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E/blob/main/tests/test_checkout.py">Ler o cenário ↗</a></div>
         </article>
         <article>
-          <p class="label">Playwright · Pytest · 8 cenários</p>
+          <p class="project-kicker">02 / Interações e consistência de dados <span>8 cenários</span></p>
           <h3>The Internet</h3>
-          <p class="risk"><strong>Risco coberto:</strong> ações indisponíveis após carregamento e saldos associados à pessoa errada ao ordenar uma tabela.</p>
-          <p>Oito cenários verificam autenticação, carregamento assíncrono, controles dinâmicos e diálogos JavaScript. A ordenação compara as linhas completas para conferir a associação entre titulares e valores.</p>
-          <figure class="project-shot"><img src="images/playwright-data-table.png" alt="Tabela de dados do The Internet com nomes e saldos" loading="lazy"><figcaption>Tabela de saldos · validação de ordenação</figcaption></figure>
-          <p class="evidence">Relatórios HTML e JUnit; screenshot e trace em falhas para revisar ações e estado da página. O workflow está configurado para salvar os resultados como artefato.</p>
-          <div class="links"><a href="https://github.com/meleandromelo/Automation-Playwright-E2E">Repositório ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E/actions/workflows/playwright-tests.yml">Execuções na CI ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E#relatórios-e-diagnóstico-de-falhas">Relatórios e evidências ↗</a><a href="images/playwright-data-table.png">Abrir captura</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E/blob/main/tests/test_interactions.py">Ler os cenários ↗</a></div>
+          <ul class="badges" aria-label="Stack e tipo de teste do The Internet"><li>Playwright</li><li>Pytest</li><li>E2E</li><li class="badge-ci">CI</li></ul>
+          <p class="risk"><strong>Risco coberto:</strong> controles indisponíveis e saldos associados à pessoa errada.</p>
+          <p>Autenticação, estados assíncronos e diálogos. A ordenação compara linhas completas para preservar a associação entre pessoas e valores.</p>
+          <figure class="project-shot"><a href="images/playwright-data-table.png" aria-label="Ampliar captura da tabela do The Internet"><img src="images/playwright-data-table.png" alt="Tabela do The Internet com titulares e saldos na coluna Due" width="1200" height="760" loading="lazy"></a><figcaption><strong>Ordenar sem trocar os titulares.</strong> O teste confere os saldos nos dois sentidos e a integridade de cada linha. <a href="images/playwright-data-table.png">Ver captura completa ↗</a></figcaption></figure>
+          <p class="evidence"><strong>Diagnóstico:</strong> HTML + JUnit, screenshot e trace de falha. Upload de resultados configurado na CI.</p>
+          <div class="links"><a href="https://github.com/meleandromelo/Automation-Playwright-E2E">Repositório ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E/actions/workflows/playwright-tests.yml">Execuções na CI ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E#relatórios-e-diagnóstico-de-falhas">Relatórios e evidências ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E/blob/main/tests/test_interactions.py">Ler os cenários ↗</a></div>
         </article>
       </div>
     </section>
     <section id="robot" class="more" aria-labelledby="more">
-      <h2 id="more">Projetos com Robot Framework</h2>
-      <p class="section-intro">Palavras-chave reutilizáveis separam os cenários das interações com a interface, facilitando a leitura e a manutenção.</p>
+      <p class="label">Robot Framework</p>
+      <h2 id="more">Jornadas de compra e acesso.</h2>
+      <p class="section-intro">Cenários legíveis, com palavras-chave reutilizáveis e relatórios locais para investigar o resultado de cada etapa.</p>
       <div class="grid">
         <article>
-          <p class="label">Robot Framework · Browser · 16 cenários E2E</p>
+          <p class="project-kicker">03 / Jornada de e-commerce <span>16 cenários</span></p>
           <h3>Automation Exercise</h3>
-          <p class="risk"><strong>Risco coberto:</strong> falhas de cadastro e autenticação, itens perdidos na jornada de compra e pedidos que não chegam à confirmação.</p>
-          <p>Oito suítes cobrem conta, catálogo, busca, carrinho, checkout, contato e newsletter. A jornada de visitante verifica se o produto permanece no pedido após o cadastro durante a compra.</p>
-          <p class="evidence">Relatórios e logs HTML, resultado XML e captura em caso de falha. Os fluxos de cadastro usam contas temporárias com limpeza ao final.</p>
+          <ul class="badges" aria-label="Stack e tipo de teste do Automation Exercise"><li>Robot Framework</li><li>Browser</li><li>E2E</li><li>Execução local</li></ul>
+          <p class="risk"><strong>Risco coberto:</strong> falhas de cadastro e perda de itens durante a compra.</p>
+          <p>Oito suítes cobrem conta, catálogo, carrinho, checkout, contacto e newsletter. A jornada de visitante confere a permanência do produto após o cadastro.</p>
+          <p class="evidence"><strong>Diagnóstico:</strong> relatório e log HTML, XML e captura de falha. Contas temporárias com limpeza ao final.</p>
           <p class="ci-status">Execução local documentada · CI ainda não configurada.</p>
           <div class="links"><a href="https://github.com/meleandromelo/automation_exercise">Repositório ↗</a><a href="https://github.com/meleandromelo/automation_exercise#relatórios-e-evidências">Relatórios e evidências ↗</a><a href="https://github.com/meleandromelo/automation_exercise#instalação-e-execução-no-powershell">Como executar ↗</a></div>
         </article>
         <article>
-          <p class="label">Robot Framework · SeleniumLibrary · 3 cenários</p>
+          <p class="project-kicker">04 / Autenticação e feedback <span>3 cenários</span></p>
           <h3>Desafio de login</h3>
-          <p class="risk"><strong>Risco coberto:</strong> impedir o acesso de um usuário válido ou exibir feedback incorreto para credenciais inválidas.</p>
-          <p>Três cenários verificam a confirmação de acesso válido e as mensagens específicas para usuário e senha incorretos. Casos, palavras-chave e dados ficam em arquivos separados.</p>
-          <p class="evidence">Relatórios e logs HTML e resultado XML gerados localmente pelo Robot Framework, com instruções para instalação e execução.</p>
+          <ul class="badges" aria-label="Stack e tipo de teste do Desafio de login"><li>Robot Framework</li><li>SeleniumLibrary</li><li>E2E</li><li>Execução local</li></ul>
+          <p class="risk"><strong>Risco coberto:</strong> bloquear um acesso válido ou informar incorretamente o erro de credencial.</p>
+          <p>Login válido e mensagens específicas para usuário e senha incorretos. Casos, ações e dados ficam separados para facilitar a manutenção.</p>
+          <p class="evidence"><strong>Diagnóstico:</strong> relatório e log HTML e resultado XML, com execução local documentada.</p>
           <p class="ci-status">Execução local documentada · CI ainda não configurada.</p>
           <div class="links"><a href="https://github.com/meleandromelo/desafio-login-robot">Repositório ↗</a><a href="https://github.com/meleandromelo/desafio-login-robot#instalação-e-execução">Relatórios e execução ↗</a><a href="https://github.com/meleandromelo/desafio-login-robot/blob/main/tests/login_tests.robot">Ler os cenários ↗</a></div>
         </article>
@@ -105,7 +112,20 @@ subtotal, tax, total = checkout.totals()
         </div>
       </div>
     </section>
+    <section id="contacto" class="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="label">Portugal / remoto · Foco de oportunidades</p>
+        <h2 id="contact-title">Vamos conversar sobre qualidade?</h2>
+        <p>Procura alguém para apoiar a qualidade de aplicações web? Conheça o meu código ou entre em contacto para conversar sobre QA e automação de testes.</p>
+      </div>
+      <div class="contact-links">
+        <a class="button" href="mailto:meleandromelo@gmail.com">Enviar e-mail ↗</a>
+        <a href="https://www.linkedin.com/in/meleandromelo/">LinkedIn ↗</a>
+        <a href="https://github.com/meleandromelo">GitHub ↗</a>
+        <span class="contact-email">meleandromelo@gmail.com</span>
+      </div>
+    </section>
   </main>
-  <footer class="wrap"><span>Leandro Melo</span><a href="https://github.com/meleandromelo">@meleandromelo no GitHub ↗</a></footer>
+  <footer class="wrap"><span>Leandro Melo · QA e automação web</span><a href="#conteudo">Voltar ao início ↑</a><a href="https://github.com/meleandromelo">@meleandromelo no GitHub ↗</a></footer>
 </body>
 </html>
