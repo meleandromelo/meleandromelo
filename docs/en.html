@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Leandro Melo · QA and web test automation with Python, Selenium, Playwright and Robot Framework. Critical flows, regression testing, failure diagnosis and continuous integration.">
+  <title>Leandro Melo · QA Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" hreflang="pt-BR" href="https://meleandromelo.github.io/meleandromelo/">
+  <link rel="alternate" hreflang="en" href="https://meleandromelo.github.io/meleandromelo/en.html">
+  <script src="language.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Skip to content</a>
+  <header class="mast wrap">
+    <a class="brand" href="#conteudo">Leandro Melo</a>
+    <nav aria-label="Main navigation"><a href="#projetos">Projects</a><a href="#abordagem">How I work</a><a href="#contacto">Contact ↓</a></nav>
+    <nav class="language-switch" aria-label="Language"><a href="index.html?lang=pt" lang="pt-BR" hreflang="pt-BR">Português</a><a href="en.html?lang=en" lang="en" hreflang="en" aria-current="page">English</a></nav>
+  </header>
+  <main id="conteudo" class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="label">QA · Python · Web test automation</p>
+        <h1 id="title">Test automation<span>.</span></h1>
+        <p class="lead">I’m Leandro Melo. I automate critical flows to detect regressions in access, purchases and data. Maintainable code, failure evidence and CI integration support the investigation.</p>
+        <p class="intro-links"><a class="button" href="#projetos">Explore the projects ↓</a><a href="#contacto">Get in touch ↓</a></p>
+        <ul class="overview" aria-label="Portfolio at a glance"><li><strong>4</strong> web projects</li><li><strong>34</strong> scenarios</li><li><strong>2</strong> suites with CI</li></ul>
+      </div>
+      <figure class="specimen">
+        <figcaption><span class="specimen-label">Inside the test</span><strong>Is the order total correct?</strong></figcaption>
+        <pre><code><span class="comment"># Check the order total</span>
+subtotal, tax, total = checkout.totals()
+
+<b>assert</b> total == subtotal + tax</code></pre>
+        <p class="code-context">Checkout excerpt · Selenium + Pytest. This assertion checks the sum; the full test also recalculates amounts using the catalogue prices.</p>
+        <a href="https://github.com/meleandromelo/Automation-Selenium-E2E/blob/main/tests/test_checkout.py">Read the full test ↗</a>
+      </figure>
+    </section>
+    <section id="projetos" aria-labelledby="cases">
+      <p class="label">Selected projects</p>
+      <h2 id="cases">From risk to verification.</h2>
+      <p class="section-intro">Four projects in demo environments. Start with the risk covered, review the scenarios and explore the evidence.</p>
+      <div class="grid">
+        <article>
+          <p class="project-kicker">01 / Purchases and pricing integrity <span>7 scenarios</span></p>
+          <h3>SauceDemo</h3>
+          <ul class="badges" aria-label="SauceDemo stack and test type"><li>Selenium</li><li>Pytest</li><li>E2E</li><li class="badge-ci">CI</li></ul>
+          <p class="risk"><strong>Risk covered:</strong> lost items or incorrect charges at checkout.</p>
+          <p>Login, sorting, cart and checkout. The test checks items and catalogue prices, then recalculates the subtotal, tax and total.</p>
+          <figure class="project-shot"><a href="images/saucedemo-inventory.png" aria-label="Enlarge the SauceDemo inventory screenshot"><img src="images/saucedemo-inventory.png" alt="SauceDemo inventory showing product names, prices and add-to-cart buttons" width="1200" height="760" loading="lazy"></a><figcaption><strong>Where do the prices come from?</strong> This catalogue provides the reference prices used to check the order summary. <a href="images/saucedemo-inventory.png">View full screenshot ↗</a></figcaption></figure>
+          <p class="evidence"><strong>Diagnostics:</strong> HTML + JUnit and a failure screenshot. Result uploads are configured in CI.</p>
+          <div class="links"><a href="https://github.com/meleandromelo/Automation-Selenium-E2E">Repository ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E/actions/workflows/selenium-tests.yml">CI runs ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E#relatórios-e-integração-contínua">Reports and evidence ↗</a><a href="https://github.com/meleandromelo/Automation-Selenium-E2E/blob/main/tests/test_checkout.py">Read the scenario ↗</a></div>
+        </article>
+        <article>
+          <p class="project-kicker">02 / Interactions and data consistency <span>8 scenarios</span></p>
+          <h3>The Internet</h3>
+          <ul class="badges" aria-label="The Internet stack and test type"><li>Playwright</li><li>Pytest</li><li>E2E</li><li class="badge-ci">CI</li></ul>
+          <p class="risk"><strong>Risk covered:</strong> unavailable controls and balances linked to the wrong person.</p>
+          <p>Authentication, asynchronous states and dialogs. Sorting checks compare entire rows to preserve the link between people and balances.</p>
+          <figure class="project-shot"><a href="images/playwright-data-table.png" aria-label="Enlarge The Internet data table screenshot"><img src="images/playwright-data-table.png" alt="The Internet data table with account holders and balances in the Due column" width="1200" height="760" loading="lazy"></a><figcaption><strong>Sort while preserving account holders.</strong> The test checks balances in both sort directions and verifies that each row remains intact. <a href="images/playwright-data-table.png">View full screenshot ↗</a></figcaption></figure>
+          <p class="evidence"><strong>Diagnostics:</strong> HTML + JUnit, a failure screenshot and trace. Result uploads are configured in CI.</p>
+          <div class="links"><a href="https://github.com/meleandromelo/Automation-Playwright-E2E">Repository ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E/actions/workflows/playwright-tests.yml">CI runs ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E#relatórios-e-diagnóstico-de-falhas">Reports and evidence ↗</a><a href="https://github.com/meleandromelo/Automation-Playwright-E2E/blob/main/tests/test_interactions.py">Read the scenarios ↗</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="robot" class="more" aria-labelledby="more">
+      <p class="label">Robot Framework</p>
+      <h2 id="more">Purchase and login journeys.</h2>
+      <p class="section-intro">Readable scenarios, reusable keywords and local reports to investigate each step’s outcome.</p>
+      <div class="grid">
+        <article>
+          <p class="project-kicker">03 / E-commerce journey <span>16 scenarios</span></p>
+          <h3>Automation Exercise</h3>
+          <ul class="badges" aria-label="Automation Exercise stack and test type"><li>Robot Framework</li><li>Browser</li><li>E2E</li><li>Local execution</li></ul>
+          <p class="risk"><strong>Risk covered:</strong> registration failures and items lost during a purchase.</p>
+          <p>Eight suites cover accounts, catalogue, cart, checkout, contact and newsletter. The guest journey checks that the product remains in the order after registration.</p>
+          <p class="evidence"><strong>Diagnostics:</strong> HTML report and log, XML and a failure screenshot. Temporary accounts are cleaned up afterwards.</p>
+          <p class="ci-status">Local execution documented · CI not yet configured.</p>
+          <div class="links"><a href="https://github.com/meleandromelo/automation_exercise">Repository ↗</a><a href="https://github.com/meleandromelo/automation_exercise#relatórios-e-evidências">Reports and evidence ↗</a><a href="https://github.com/meleandromelo/automation_exercise#instalação-e-execução-no-powershell">How to run ↗</a></div>
+        </article>
+        <article>
+          <p class="project-kicker">04 / Authentication and feedback <span>3 scenarios</span></p>
+          <h3>Login challenge</h3>
+          <ul class="badges" aria-label="Login challenge stack and test type"><li>Robot Framework</li><li>SeleniumLibrary</li><li>E2E</li><li>Local execution</li></ul>
+          <p class="risk"><strong>Risk covered:</strong> blocking a valid login or displaying incorrect credential error messages.</p>
+          <p>Valid login and specific messages for incorrect usernames and passwords. Test cases, actions and data are separated for easier maintenance.</p>
+          <p class="evidence"><strong>Diagnostics:</strong> HTML report and log and XML results, with documented local execution.</p>
+          <p class="ci-status">Local execution documented · CI not yet configured.</p>
+          <div class="links"><a href="https://github.com/meleandromelo/desafio-login-robot">Repository ↗</a><a href="https://github.com/meleandromelo/desafio-login-robot#instalação-e-execução">Reports and execution ↗</a><a href="https://github.com/meleandromelo/desafio-login-robot/blob/main/tests/login_tests.robot">Read the scenarios ↗</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="abordagem" class="approach" aria-labelledby="approach-title">
+      <h2 id="approach-title">How I structure automation and investigate failures</h2>
+      <div class="approach-grid">
+        <div>
+          <h3>Organise for maintenance</h3>
+          <ul>
+            <li>Tests describe the flow and expected result; Page Objects and keywords hold reusable actions and locators.</li>
+            <li>For example, a changed login field is updated in the shared locator without editing every scenario.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Wait and diagnose</h3>
+          <ul>
+            <li>I wait for the required state: a visible element or an enabled field. I use explicit waits in Selenium and auto-waiting with <code>expect</code> in Playwright to reduce synchronisation failures.</li>
+            <li>In CI, I start with the report, check the screenshot and, with Playwright, review the trace to identify the failing action and state.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Choose the coverage</h3>
+          <ul>
+            <li>I prioritise critical flows and repeatable regression checks: login, cart persistence and purchase confirmation.</li>
+            <li>I use manual testing for exploration and visual judgement. For isolated rules, such as tax calculations, I prefer unit or API tests when that layer is available.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" class="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="label">Portugal / remote · Opportunity focus</p>
+        <h2 id="contact-title">Let’s talk about quality.</h2>
+        <p>Looking for someone to support web application quality? Explore my code or get in touch to discuss QA and test automation.</p>
+      </div>
+      <div class="contact-links">
+        <a class="button" href="mailto:meleandromelo@gmail.com">Send an email ↗</a>
+        <a href="https://www.linkedin.com/in/meleandromelo/">LinkedIn ↗</a>
+        <a href="https://github.com/meleandromelo">GitHub ↗</a>
+        <span class="contact-email">meleandromelo@gmail.com</span>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Leandro Melo · QA and web test automation</span><a href="#conteudo">Back to top ↑</a><a href="https://github.com/meleandromelo">@meleandromelo on GitHub ↗</a></footer>
+</body>
+</html>

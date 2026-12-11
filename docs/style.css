@@ -23,7 +23,10 @@ a:focus-visible { outline: 3px solid #b75a28; outline-offset: 4px; }
 .skip:focus { transform: none; }
 .mast, nav, footer, .links, .intro-links { display: flex; align-items: center; }
 .mast, footer { justify-content: space-between; gap: 1.5rem; }
-.mast { border-bottom: 1px solid var(--ink); padding-block: 1.25rem; }
+.mast { flex-wrap: wrap; border-bottom: 1px solid var(--ink); padding-block: 1.25rem; }
+.language-switch { gap: .15rem; padding: .2rem; border: 1px solid var(--line); border-radius: 3px; font-size: .82rem; }
+.language-switch a { display: inline-flex; align-items: center; min-height: 40px; padding: .35rem .65rem; border-radius: 2px; }
+.language-switch [aria-current="page"] { background: var(--ink); color: var(--paper); }
 .brand { font: bold 1.4rem var(--serif); text-decoration: none; }
 nav { flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .92rem; }
 nav a { padding-block: .4rem; text-decoration: none; }
